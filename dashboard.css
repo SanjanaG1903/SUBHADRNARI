@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #5f2c82,
+        #ff4b91
+    );
+
+    min-height: 100vh;
+}
+
+.dashboard-container {
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 42px;
+}
+
+.header span {
+    color: gold;
+}
+
+.header p {
+    color: white;
+    font-size: 18px;
+}
+
+.route-box {
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(15px);
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    display: flex;
+    gap: 10px;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 20px;
+}
+
+.route-box input {
+    padding: 14px;
+
+    width: 250px;
+
+    border: none;
+    border-radius: 10px;
+
+    outline: none;
+}
+
+.route-box button {
+    background: gold;
+    border: none;
+
+    padding: 14px 20px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.route-box button:hover {
+    transform: scale(1.05);
+}
+
+#map {
+    height: 500px;
+    width: 100%;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.3);
+}
+
+.sos-btn {
+    width: 100%;
+
+    margin-top: 20px;
+
+    background: red;
+    color: white;
+
+    border: none;
+
+    padding: 18px;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+.sos-btn:hover {
+    transform: scale(1.03);
+}
+.contact-box {
+
+    background:
+    rgba(255,255,255,0.15);
+
+    backdrop-filter:
+    blur(15px);
+
+    margin-top: 20px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    text-align: center;
+}
+
+.contact-box h2 {
+
+    color: white;
+
+    margin-bottom: 15px;
+}
+
+.contact-box input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin: 10px 0;
+
+    border: none;
+
+    border-radius: 10px;
+
+    outline: none;
+}
+
+.contact-box button {
+
+    background: gold;
+
+    border: none;
+
+    padding: 14px 20px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+}
+.safety-btn {
+
+    background:
+    linear-gradient(
+    45deg,
+    #00c853,
+    #64dd17
+    );
+
+    border: none;
+
+    padding: 12px;
+
+    width: 100%;
+
+    margin-top: 10px;
+
+    border-radius: 12px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}

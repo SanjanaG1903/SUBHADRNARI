@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+                   initial-scale=1.0">
+
+    <title>SUBHADRNARI Dashboard</title>
+
+    <link rel="stylesheet"
+          href="dashboard.css">
+
+    <!-- Leaflet CSS -->
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <!-- Routing Machine CSS -->
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css"/>
+
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- HEADER -->
+
+        <div class="header">
+
+            <h1>
+               <span> SUBHADRNARI</span>
+            </h1>
+
+            <p>
+                Women Safety &
+                Safe Route Finder
+            </p>
+
+        </div>
+
+
+        <!-- INPUT SECTION -->
+
+        
+<div class="route-box">
+
+    <input
+        type="text"
+        id="source"
+        placeholder="Enter Source">
+
+    <button
+        onclick="useCurrentLocation()">
+
+        📍 Use My Location
+
+    </button>
+
+
+    <input
+        type="text"
+        id="destination"
+        placeholder="Enter Destination">
+
+
+    <button
+        onclick="findRoute()">
+
+        Find Safe Route
+
+    </button>
+    
+<button
+onclick="calculateRouteRisk()"
+class="safety-btn">
+
+🛡️ Check Safety Score
+
+</button>
+
+</div>
+            
+        <!-- MAP -->
+
+        <div id="map"></div>
+
+
+
+        <!-- EMERGENCY CONTACTS -->
+
+<div class="contact-box">
+
+    <h2>Emergency Contacts</h2>
+
+    <input
+        type="text"
+        id="contact1"
+        placeholder="Mother / Guardian Number">
+
+    <input
+        type="text"
+        id="contact2"
+        placeholder="Father / Friend Number">
+
+    <button onclick="saveContacts()">
+
+        Save Contacts
+
+    </button>
+
+</div>
+
+
+<!-- SOS BUTTON -->
+
+<button class="sos-btn"
+        onclick="sendSOS()">
+
+    🚨 SOS EMERGENCY
+
+</button>
+
+
+
+    <!-- Leaflet JS -->
+
+    <script src=
+"https://unpkg.com/leaflet/dist/leaflet.js">
+    </script>
+
+
+    <!-- Routing Machine -->
+
+    <script src=
+"https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js">
+    </script>
+
+
+    <!-- Dashboard JS -->
+
+    <script src=
+"dashboard.js">
+    </script>
+
+</body>
+</html>

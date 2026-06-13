@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #5f2c82,
+        #ff4b91
+    );
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 400px;
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(15px);
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,0.3);
+
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.app-name {
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.app-name span {
+    color: #FFD700;
+}
+
+.tagline {
+    color: #f1f1f1;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+
+    margin: 10px 0;
+
+    border: none;
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    margin-top: 15px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #FFD700;
+    color: black;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: white;
+}
+
+.switch-text {
+    margin-top: 20px;
+    color: white;
+}
+
+.switch-text span {
+    color: #FFD700;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.switch-text span:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 450px) {
+
+    .login-box {
+        width: 90%;
+        padding: 30px;
+    }
+
+    .app-name {
+        font-size: 32px;
+    }
+}

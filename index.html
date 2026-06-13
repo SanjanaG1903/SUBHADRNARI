@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>SUBHA<span>DRNARI</span></title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="login-box">
+
+            <h1 class="app-name">
+                SUBHA<span>DRNARI</span>
+            </h1>
+
+            <p class="tagline">
+                Your Safety, Our Priority
+            </p>
+
+            <!-- LOGIN FORM -->
+            <div id="loginForm">
+
+                <h2>Login</h2>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter Email"
+                >
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter Password"
+                >
+
+                <button onclick="loginUser()">
+                    Login
+                </button>
+
+                <p class="switch-text">
+                    Don’t have an account?
+
+                    <span onclick="showSignup()">
+                        Create Account
+                    </span>
+                </p>
+
+            </div>
+
+            <!-- SIGNUP FORM -->
+            <div id="signupForm" style="display: none;">
+
+                <h2>Create Account</h2>
+
+                <input
+                    type="text"
+                    id="signupName"
+                    placeholder="Full Name"
+                >
+
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="Email"
+                >
+
+                <input
+                    type="password"
+                    id="signupPassword"
+                    placeholder="Password"
+                >
+
+                <button onclick="signupUser()">
+                    Create Account
+                </button>
+
+                <p class="switch-text">
+                    Already have an account?
+
+                    <span onclick="showLogin()">
+                        Login
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="firebase.js"></script>
+    <script src="login.js"></script>
+
+</body>
+</html>
